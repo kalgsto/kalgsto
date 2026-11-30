@@ -6,10 +6,10 @@ My work focuses on three practical failure modes in production agent setups: **c
 
 ## Featured Systems & Open-Source Repositories
 
-### 1. [Sleep-Time Self-Improving Agent Harness](https://github.com/kalgsto/sleep-time-agent-harness)
-**Live Essay:** [kalgsto.github.io/sleep-time-agent-harness](https://kalgsto.github.io/sleep-time-agent-harness/) | **Raw Agent Spec:** [AGENT_HARNESS_BLUEPRINT.md](https://kalgsto.github.io/sleep-time-agent-harness/AGENT_HARNESS_BLUEPRINT.md)
+### 1. [Daily Reflection for Self-Improving AI Agents](https://github.com/kalgsto/daily-reflection-ai-agents)
+**Live Essay:** [kalgsto.github.io/daily-reflection-ai-agents](https://kalgsto.github.io/daily-reflection-ai-agents/) | **Raw Agent Spec:** [AGENT_HARNESS_BLUEPRINT.md](https://kalgsto.github.io/daily-reflection-ai-agents/AGENT_HARNESS_BLUEPRINT.md)
 
-Decoupled architecture and stack-agnostic implementation specification replacing hot-path self-editing with offline sleep-time reflection and outside-the-loop verification:
+Practical context organization and daily (or on-demand) reflection pattern for existing off-the-shelf AI assistants -- no custom agents to build and no runaway overnight token loops:
 - **Four-Ring Progressive Disclosure:** Separates always-loaded routing pointers (`~5,000` tokens across global rules), domain-scoped atomic memories (`<= 2,500` tokens per file), on-demand task skills, and external ground-truth MCP/notebook stores.
 - **Closed-Loop Evolution Ledger:** Tracks explicit user corrections and silent tool-retry trajectories in `evolution_ledger.json`, requiring pre-patch backups, confirm-first surgical diffs, 3-run post-apply verification windows, `wontfix` memory, and deterministic `banned_regression_tokens` checks.
 - **Cross-Stack Agent Ingestion:** Ships a zero-boilerplate `AGENT_HARNESS_BLUEPRINT.md` and `llms.txt` index so collaborators on Gemini Web, Google Antigravity, Claude Code, Cursor, Windsurf, or GitHub Copilot can run a read-only diagnostic audit on their own environments.

@@ -61,7 +61,15 @@ Stack-agnostic architecture specification replacing hot-path self-editing with o
 - **Closed-Loop Evolution Ledger:** Tracks user corrections and silent tool-retry trajectories in `evolution_ledger.json` with pre-patch backups, confirm-first diffs, 3-run verification windows, and regression token bans.
 - **Cross-Stack Ingestion:** Ships `AGENT_HARNESS_BLUEPRINT.md` and `llms.txt` so agents on Gemini, Antigravity, Claude Code, Cursor, Windsurf, or GitHub Copilot can audit their own setups read-only.
 
-### 3. Ground-Truth MCP Server & Sharded Corpus (Cloud Run + FastMCP)
+### 3. [AI Cryptanalysis, Elliptic Curves & The 2027 PQC Sprint](https://github.com/kalgsto/ai-cryptanalysis-pqc-2027) (Updated Daily)
+**Live Interactive Dossier:** [kalgsto.github.io/ai-cryptanalysis-pqc-2027](https://kalgsto.github.io/ai-cryptanalysis-pqc-2027/) | **Raw Agent Spec:** [llms.txt](https://kalgsto.github.io/ai-cryptanalysis-pqc-2027/llms.txt)
+
+Zero-dependency primary-source technical briefing separating verified December 2026 frontier AI cryptographic disclosures from unsubstantiated rumors and tracking Q1 2027 WebPKI `ECDSA P-256` CA distrust cutoffs:
+- **Epistemic Fact-Check Ledger & Chronology:** Grades every government advisory, root-program cutoff, AI lab safeguard update, and viral claim (`CONFIRMED`, `UNVERIFIED`, `DISPUTED`, `FALSE`) strictly against primary documents.
+- **Public-Leak Crisis Stress-Test & Operator Playbook:** Models `0-72h`, `Days 4-30`, and `Months 2-12` operational fallout across hybrid TLS 1.3 (`X25519MLKEM768`), Windows Schannel, SSL-decrypting proxies, WebPKI CAs, SSH/JWT/Passkeys, and `secp256k1` UTXO classes, paired with a read-only OpenSSL 3.5+ and PowerShell 7 self-audit command builder.
+- **Dark-First, Print-Safe & Agent-Digestible:** Built with OKLCH perceptual tokens, `65ch` reading measure, WCAG 2.2 SC 1.4.13 accessible tooltips, black-toner `@media print` styling, URL hash deep-linking, and a daily-refreshed `llms.txt` companion.
+
+### 4. Ground-Truth MCP Server & Sharded Corpus (Cloud Run + FastMCP)
 Remote OAuth 2.1 **FastAPI + FastMCP** server over Streamable HTTP backed by an offline Python + PowerShell 7 ETL pipeline:
 - **Hybrid Hot/Cold Indexing:** Compiles structured plugin shards, mapped engine settings, and headless Ghidra 12.2 symbol/RTTI/string-xref shards into a `SQLite` hot index paired with on-demand cloud object storage retrieval.
 - **Deterministic Validation Tools:** Exposes N-way conflict diffs, cross-plugin override chains, engine setting lookups, and byte-accurate release-copy validators so connected agents query verified ground truth instead of guessing.

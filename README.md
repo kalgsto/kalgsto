@@ -53,7 +53,14 @@ Exports full Google Gemini sessions (including Task-mode thinking steps, standar
 - **1-Click Privacy Scrub (`Clean` Toggle):** Automatically redacts emails, phone numbers, local user paths, API tokens/JWTs, IP addresses, custom terms, and optional thinking panels or clock timestamps.
 - **Cross-Device Ergonomics:** Isolated Shadow DOM toolbar with click-and-drag (desktop), tap-and-hold (mobile/touch), keyboard arrow nudging, `localStorage` position persistence, and WCAG 2.2 AA custom tooltips.
 
-### 2. [Daily Reflection for Self-Improving AI Agents](https://github.com/kalgsto/daily-reflection-ai-agents) (`v1.0.3`)
+### 2. [Discord DOM Scroll Capture](https://github.com/kalgsto/discord-dom-capture) (`v2.0.1`)
+**[1-Click Install (Tampermonkey / Violentmonkey)](https://raw.githubusercontent.com/kalgsto/discord-dom-capture/main/discord-dom-capture.user.js)**
+
+Zero-API, zero-token Discord Web (`discord.com`, `ptb`, `canary`) DOM scroll-capture userscript exporting AI-ready Markdown and self-contained offline HTML archives:
+- **True-to-Discord Offline HTML Reader:** Onyx, Ash, and Light themes, Compact/Cozy toggle, live search, author filter, jump-to-reply navigation, deduplicated role color/gradient classes, animated reactions, lazy media loading, expired-CDN fallback, keyboard accessibility, mobile responsiveness, and grayscale-safe `@media print` styling.
+- **AI-Ready Markdown & Client-Side Redaction:** Uniform CRLF Markdown with nested Discord headings (`####`–`######`), reply context, embeds, attachments, and built-in secret redaction across both Markdown and HTML outputs.
+- **Direct Folder Drop & IndexedDB Link Cache:** Shadow DOM capture HUD with File System Access API folder drops (plus standard browser download fallback), Restore Last Drop, and persistent per-server channel/user link resolution.
+### 3. [Daily Reflection for Self-Improving AI Agents](https://github.com/kalgsto/daily-reflection-ai-agents) (`v1.0.3`)
 **Live Essay:** [kalgsto.github.io/daily-reflection-ai-agents](https://kalgsto.github.io/daily-reflection-ai-agents/) | **Raw Agent Spec:** [AGENT_HARNESS_BLUEPRINT.md](https://kalgsto.github.io/daily-reflection-ai-agents/AGENT_HARNESS_BLUEPRINT.md)
 
 Stack-agnostic architecture specification replacing hot-path self-editing with offline reflection and outside-the-loop verification:
@@ -61,7 +68,7 @@ Stack-agnostic architecture specification replacing hot-path self-editing with o
 - **Closed-Loop Evolution Ledger:** Tracks user corrections and silent tool-retry trajectories in `evolution_ledger.json` with pre-patch backups, confirm-first diffs, 3-run verification windows, and regression token bans.
 - **Cross-Stack Ingestion:** Ships `AGENT_HARNESS_BLUEPRINT.md` and `llms.txt` so agents on Gemini, Antigravity, Claude Code, Cursor, Windsurf, or GitHub Copilot can audit their own setups read-only.
 
-### 3. [AI Cryptanalysis, Elliptic Curves & The 2027 PQC Sprint](https://github.com/kalgsto/ai-cryptanalysis-pqc-2027) (Updated Daily)
+### 4. [AI Cryptanalysis, Elliptic Curves & The 2027 PQC Sprint](https://github.com/kalgsto/ai-cryptanalysis-pqc-2027) (Updated Daily)
 **Live Interactive Dossier:** [kalgsto.github.io/ai-cryptanalysis-pqc-2027](https://kalgsto.github.io/ai-cryptanalysis-pqc-2027/) | **Raw Agent Spec:** [llms.txt](https://kalgsto.github.io/ai-cryptanalysis-pqc-2027/llms.txt)
 
 Zero-dependency primary-source technical briefing separating verified December 2026 frontier AI cryptographic disclosures from unsubstantiated rumors and tracking Q1 2027 WebPKI `ECDSA P-256` CA distrust cutoffs:
@@ -69,7 +76,7 @@ Zero-dependency primary-source technical briefing separating verified December 2
 - **Public-Leak Crisis Stress-Test & Operator Playbook:** Models `0-72h`, `Days 4-30`, and `Months 2-12` operational fallout across hybrid TLS 1.3 (`X25519MLKEM768`), Windows Schannel, SSL-decrypting proxies, WebPKI CAs, SSH/JWT/Passkeys, and `secp256k1` UTXO classes, paired with a read-only OpenSSL 3.5+ and PowerShell 7 self-audit command builder.
 - **Dark-First, Print-Safe & Agent-Digestible:** Built with OKLCH perceptual tokens, `65ch` reading measure, WCAG 2.2 SC 1.4.13 accessible tooltips, black-toner `@media print` styling, URL hash deep-linking, and a daily-refreshed `llms.txt` companion.
 
-### 4. Ground-Truth MCP Server & Sharded Corpus (Cloud Run + FastMCP)
+### 5. Ground-Truth MCP Server & Sharded Corpus (Cloud Run + FastMCP)
 Remote OAuth 2.1 **FastAPI + FastMCP** server over Streamable HTTP backed by an offline Python + PowerShell 7 ETL pipeline:
 - **Hybrid Hot/Cold Indexing:** Compiles structured plugin shards, mapped engine settings, and headless Ghidra 12.2 symbol/RTTI/string-xref shards into a `SQLite` hot index paired with on-demand cloud object storage retrieval.
 - **Deterministic Validation Tools:** Exposes N-way conflict diffs, cross-plugin override chains, engine setting lookups, and byte-accurate release-copy validators so connected agents query verified ground truth instead of guessing.
